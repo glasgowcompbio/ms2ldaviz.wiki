@@ -2,7 +2,7 @@
 
 A collection of useful tips for ms2lda.
 
-## Creating database dump on the digitalocean server
+## 1. Creating database dump on the digitalocean server
 
 The following are the steps to manually backup and restore the Ms2ldavis database on DigitalOcean. We can do this is on top of the regular automatic backup from DO, e.g. when we want to import data locally.
 
@@ -18,4 +18,11 @@ $ sudo -u postgres -i
 $ dropdb postgres
 $ createdb postgres
 $ pg_restore -Fc ms2ldaviz_db.dump -d postgres --clean --no-acl --no-owner
+```
+2. Running Jupyter Notebook
+
+[Django extensions](https://django-extensions.readthedocs.io/en/latest/shell_plus.html#ipython-notebook) is included in the project, so you can run Jupyter notebook and access django objects from it. This is very useful for debugging. From the virtual environment:
+
+```
+$ python manage.py shell_plus --notebook --settings=ms2ldaviz.settings_joe
 ```
