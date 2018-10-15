@@ -19,7 +19,7 @@ $ dropdb postgres
 $ createdb postgres
 $ pg_restore -Fc ms2ldaviz_db.dump -d postgres --clean --no-acl --no-owner
 ```
-2. Running Jupyter Notebook
+## 2. Running Jupyter Notebook
 
 [Django extensions](https://django-extensions.readthedocs.io/en/latest/shell_plus.html#ipython-notebook) is included in the project, so you can run Jupyter notebook and access django objects from it. This is very useful for debugging. From the virtual environment:
 
