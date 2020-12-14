@@ -12,6 +12,11 @@ $ sudo -u postgres -i
 $ pg_dump -U django -h localhost -Fc --no-owner --no-acl --clean > ms2ldaviz_db.dump
 ```
 
+Alternatively, we can also remote dump from our local computer:
+```
+$ pg_dump -U django -h <ip_address> -Fc --no-owner --no-acl --clean > ms2ldaviz_db.dump
+```
+
 To restore:
 ```
 $ sudo -u postgres -i
